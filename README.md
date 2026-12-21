@@ -4,13 +4,16 @@
 
 **给任何 AI 装上的 Mac 本地感官外设：离线五语种听写 · 24h 本地听觉时间轴 · 2D 声纹空间 · 本地只读 MCP**
 
-[简体中文](./README.md) · [English](./README.en.md) · [官网与视频演示](https://pobbot.com/sense/?lang=zh-Hans) · [直接下载 macOS 公证版 DMG](https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg)
+[简体中文](./README.md) · [English](./README.en.md) · [官网与视频演示](https://pobbot.com/sense/?lang=zh-Hans) · [直接下载 macOS 公证版 DMG](https://pobbot.com/dl/pobsense)
 
 <br />
 
-<a href="https://pobbot.com/sense/?lang=zh-Hans">
-  <img src="./assets/preview-zh.jpg" alt="PobSense 24h 本地听觉时间轴与 2D 声纹空间" width="880" />
+<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2">
+  <img src="./assets/preview-zh.jpg" alt="PobSense 60 秒全功能旗舰演示视频（点击播放）" width="880" />
 </a>
+
+**▶ 点击封面观看 60 秒全功能演示（5 语种原生配音）：**
+[简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=2) · [English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=2) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=2)
 
 </div>
 

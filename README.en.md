@@ -4,13 +4,16 @@
 
 **Local eyes & ears for any AI on Mac — 5-language offline dictation, 24h local audio timeline, 2D Voiceprint Space & local read-only MCP**
 
-[English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download Notarized DMG](https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg)
+[English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download Notarized DMG](https://pobbot.com/dl/pobsense)
 
 <br />
 
-<a href="https://pobbot.com/sense/">
-  <img src="./assets/preview-en.jpg" alt="PobSense 24h Local Audio Timeline & 2D Voiceprint Space" width="880" />
+<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2">
+  <img src="./assets/preview-en.jpg" alt="PobSense 60s Full Feature Video Demo (Click to Watch)" width="880" />
 </a>
+
+**▶ Watch the 60s Full Product Film (5 Languages):**
+[English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2) · [简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=2) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=2) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=2)
 
 </div>
 
