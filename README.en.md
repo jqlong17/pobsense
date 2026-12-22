@@ -24,10 +24,10 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.58 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.67 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
 - **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
 
-## Key Capabilities (`v0.0.8`)
+## Key Capabilities (`v0.0.9`)
 
 1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Rich Share)**
    - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; your local agent writes structured minutes straight back into PobSense's **Minutes** tab (summary, clickable audio-jump range, topic-grouped conclusions, checkable `@owner` + due-date Todos);
@@ -41,13 +41,16 @@
    - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts.
 5. **Highlight-to-Fix Shared Lexicon & Cross-Tab Instant Search**
    - Highlight misheard terms to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
+6. **30-Second Quick-Start Onboarding · Verified Offline CoreML Model Download · Secure Auto-Updater (`v0.0.9`)**
+   - Rock-solid standalone DMG double-click launch with automatic bundled daemon bootstrap and canonical `~/.pobsense` storage;
+   - 5-locale Safari-Paper 3-step onboarding (live permission indicators, one-time SHA-256 verified ~208 MB CoreML offline model download with 0 bytes uploaded thereafter, and interactive Right `⌘` First-Win test box), plus SHA-256 + Apple Notarization + Team ID verified 1-click updates.
 
 ## Download & Requirements
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.0.8` · `3.58 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases))
-- **SHA-256**: `4f7739a30e582eb74f07775afeab4c2e140d84d454572a96240825bbd136b8da`
+- **Direct Notarized DMG (`v0.0.9` · `3.67 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
+- **SHA-256**: `c221b5053decd1ba64c0f7c0183cbf55e99adbac433311bf96a58260a07fb8ef`
 
 ## Trial & Pricing
 

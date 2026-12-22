@@ -24,10 +24,10 @@
 ## 为什么做 PobSense？
 
 - **100% 本机离线，0 字节音频上传云端**：录音、语音转写、说话人声纹聚类与 MCP 检索全部运行在 Apple Silicon 本地芯片上。
-- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.58 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
+- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.67 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
 - **反月费绑架**：不锁死云端黑盒，也不把 AI 纪要散落在聊天框里——本地 Claude / Cursor / Agent 总结完后通过 MCP 自动写回你的本地纸面会议纪要库。
 
-## 核心能力（`v0.0.8`）
+## 核心能力（`v0.0.9`）
 
 1. **AI 会议纪要闭环（Safari 纸面阅读桌 + MCP 自动回写 + 飞书一键分享）**
    - 时间轴一键 **「复制给 AI」**（默认首推「会议纪要」预设，自动携带 MCP 回写指令与会议起止边界），Claude / Cursor / 本地 Agent 总结后直接经 MCP（`pobsense_save_meeting_minutes`）写回 PobSense「会议纪要」Tab；
@@ -42,13 +42,16 @@
    - `>= 1.8s` 短句本地 CAM++ 实时认人，2D 画布「1 个人 = 1 颗星」居中展示；开放办公区碰到旁座杂音可一键匿名屏蔽，时间轴与 AI 复制彻底隐身。
 5. **划词纠错词表映射 & 全站四 Tab 即时搜索高亮**
    - 转写正文划词一键纠错入共享 `lexicon.toml` 并自动回刷当日历史；顶栏搜索打通「时间轴 / 说话人 / 词表 / 会议纪要」并自动黄色高亮定位。
+6. **30 秒纸面首启引导 · 端侧模型 SHA-256 校验下载 · 内建安全自动更新（`v0.0.9` 新强化）**
+   - 修复首次从 DMG 拖入 `/Applications` 独立双击启动问题，自动拉起内置守护进程并规范数据目录至 `~/.pobsense`；
+   - 5 语种 Safari-Paper 3 步首启引导窗（麦克风/系统音频/辅助功能实时状态灯、首次一键 SHA-256 校验下载 ~208 MB CoreML 离线模型，此后 0 字节联网、内置右 `⌘` 试说首胜框）；Direct 版同时内建 SHA-256 + Apple 公证 + Team ID 三重校验一键升级。
 
 ## 下载与安装
 
 - **系统要求**：macOS 15+ · Apple Silicon（M1 / M2 / M3 / M4）
 - **官网与完整视频演示**：https://pobbot.com/sense/?lang=zh-Hans
-- **公证 DMG 直链（`v0.0.8` · `3.58 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases) 下载）
-- **SHA-256**：`4f7739a30e582eb74f07775afeab4c2e140d84d454572a96240825bbd136b8da`
+- **公证 DMG 直链（`v0.0.9` · `3.67 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载）
+- **SHA-256**：`c221b5053decd1ba64c0f7c0183cbf55e99adbac433311bf96a58260a07fb8ef`
 
 ## 免费试用与授权说明
 

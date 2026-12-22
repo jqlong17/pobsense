@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.0.9 (2026-12-22)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.67 MB` (`SHA-256: c221b5053decd1ba64c0f7c0183cbf55e99adbac433311bf96a58260a07fb8ef`)
+- **Rock-Solid Standalone First Launch**: Fixed standalone DMG double-click exit on `/dev/null` stdin, ensured canonical `~/.pobsense` data storage, automatic bundled daemon startup, and non-blocking Keychain initialization with `0600` local fallback
+- **30-Second Quick-Start Onboarding & Verified CoreML Model Download**: Added 5-locale Safari-Paper 3-step onboarding window (live permission lights, one-time SHA-256 & Tar-Slip verified ~208 MB CoreML offline model download from `dl.pobbot.com` with 0 bytes uploaded thereafter, and an interactive Right `⌘` First-Win test box; zero popups for existing users)
+- **Direct Checkout Routing & Version Parity**: Unified version `0.0.9` across CLI, daemon, and app bundle
+
 ## v0.0.8 (2026-12-22)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.58 MB` (`SHA-256: 4f7739a30e582eb74f07775afeab4c2e140d84d454572a96240825bbd136b8da`)
