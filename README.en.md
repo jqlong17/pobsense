@@ -2,7 +2,7 @@
 
 # PobSense
 
-**Local eyes & ears for any AI on Mac — 5-language offline dictation, 24h local audio timeline, 2D Voiceprint Space & local read-only MCP**
+**Local eyes & ears for any AI on Mac — 220ms caret-follow offline dictation, zoomable 24h timeline with meeting markers, AI Meeting Minutes MCP loop & 2D Voiceprint Space**
 
 [English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download Notarized DMG](https://pobbot.com/dl/pobsense)
 
@@ -24,30 +24,30 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.36 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
-- **No Subscription Lock-in**: No forced cloud LLM summaries — hand clean context straight to Claude, Cursor, ChatGPT, or your local agent.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.47 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
 
-## Key Capabilities (`v0.0.6`)
+## Key Capabilities (`v0.0.7`)
 
-1. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
-   - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` right above your text cursor with `220 ms` streaming preview, zero focus steal, flicker-free commit on release, and instant switching back to the classic Minimal Bottom Pill in the menu bar — across **English, Mandarin, Cantonese, Japanese, and Korean** (including mixed-language speech);
-   - Concurrent Retina region screenshot, screen recording, and GIF capture on Right `⌥`.
-2. **24-Hour Local Audio Timeline & 1-Click "Copy for AI"**
-   - Speech density + acoustic energy curves with instant audio playback (protected against self-recapture loops);
-   - Drag any meeting segment → 1-click **Copy for AI** (index + prompt) or clean Markdown, plus a built-in **local read-only MCP server**.
-3. **Real-Time Speaker Diarization & 2D Voiceprint Space**
-   - Local CAM++ speaker matching (`>= 1.8s` utterances), plotted cleanly as "1 person = 1 star" in 2D space. Click any line to inspect its match and Top-3 candidates.
-4. **Open-Office Lifesaver: 1-Click Anonymous Mute for Nearby Voices**
-   - Mute chatty desk neighbors without even naming them (`Muted Voice #1/#2…`) — automatically hidden from timeline, Copy for AI, and local MCP, reversible anytime.
-5. **Highlight-to-Fix Shared Lexicon**
-   - Highlight any misheard acronym or project name to save it to shared `lexicon.toml` and retroactively fix today's transcript.
+1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Rich Share)**
+   - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; your local agent writes structured minutes straight back into PobSense's **Minutes** tab (summary, clickable audio-jump range, topic-grouped conclusions, checkable `@owner` + due-date Todos);
+   - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF; click any participant or `@owner` to rename globally across all historical minutes and speaker voiceprints.
+2. **Zoomable 24-Hour Timeline & Meeting Tagging Toolbar**
+   - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, resizable canvas (`120–440px`), and bidirectional timeline ↔ transcript click sync;
+   - Tag Meeting Start, Meeting End, or drag colored Meeting Range bands (plus custom tags) automatically persisted to SQLite, MCP, and Copy for AI.
+3. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
+   - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` above your text cursor (`220 ms` streaming preview, zero focus steal, 5 languages & mixed speech); tap Right `⌥` anytime for Retina screenshots, video, or GIFs.
+4. **2D Voiceprint Space & 1-Click Anonymous Bystander Mute**
+   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts.
+5. **Highlight-to-Fix Shared Lexicon & Cross-Tab Instant Search**
+   - Highlight misheard terms to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
 
 ## Download & Requirements
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
-- **Website & 5-Language Video Demo**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.0.6` · `3.36 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases))
-- **SHA-256**: `48b9a57becba7c16181d62fe9e7d253cf6ffc1c19fb3a79a756202f8d49c6ef7`
+- **Website & Feature Video Demos**: https://pobbot.com/sense/
+- **Direct Notarized DMG (`v0.0.7` · `3.47 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases))
+- **SHA-256**: `236ee31c6ca6a828555987dc1622b1c0cc2a64e37a41bee69406faeda619cefb`
 
 ## Trial & Pricing
 

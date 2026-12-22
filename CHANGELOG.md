@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.0.7 (2026-12-22)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.47 MB` (`SHA-256: 236ee31c6ca6a828555987dc1622b1c0cc2a64e37a41bee69406faeda619cefb`)
+- **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback)**: 1-click **Copy for AI** now defaults to a structured Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and tagged meeting boundaries; Claude / Cursor / local Agents write structured minutes straight back into PobSense's **Minutes** tab (summary, participants, clickable audio-jump range, topic-grouped conclusions, checkable `@owner` + due-date Todos, links, and risk notes)
+- **1-Click Share & Global Person Rename**: Copy Markdown, copy **Rich Text** (paste cleanly into Feishu / Lark / Notion with formatting preserved), generate a high-res share PNG card, export `.md`, or print PDF via `@media print`. Clicking any participant or `@owner` to rename (or setting your own real name) atomically syncs across all historical minutes and speaker voiceprint profiles
+- **Zoomable 24h Timeline & Meeting Tagging Toolbar**: Cursor-centered mousewheel zoom down to 20-minute views (adaptive 1-minute bars), Select/Pan tools, resizable canvas (`120–440px`), bidirectional timeline ↔ transcript click sync, and top tagging toolbar (Meeting Start / Meeting End / Meeting Range + custom point & colored range markers written into SQLite, MCP, and Copy for AI)
+- **Full-App Safari Paper UI & Cross-Tab Instant Search**: Unified cool-gray desk + crisp white paper hierarchy, hairline monochrome icons, viewport-locked independent panes, and top search bar highlighting matches across Timeline, Speakers, Lexicon, and Meeting Minutes
+
 ## v0.0.6 (2026-12-22)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.36 MB` (`SHA-256: 48b9a57becba7c16181d62fe9e7d253cf6ffc1c19fb3a79a756202f8d49c6ef7`)
