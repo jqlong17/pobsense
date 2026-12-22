@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 PobBot (PobSense)
+Copyright (c) 2026 PobBot
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Note: This MIT license applies to the public documentation, release notes, and
-assets hosted in this repository. The compiled PobSense macOS application binary
-distributed via GitHub Releases and https://pobbot.com/sense/ is proprietary
-commercial software governed by https://pobbot.com/terms.
