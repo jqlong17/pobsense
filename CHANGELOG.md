@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.0.8 (2026-12-22)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.58 MB` (`SHA-256: 4f7739a30e582eb74f07775afeab4c2e140d84d454572a96240825bbd136b8da`)
+- **Secure Built-In Auto-Updater (Direct DMG)**: Checks `https://dl.pobbot.com/pobsense/latest.json` silently on launch & every 24h (plus manual **Check for Updates…** in the menu bar), verifies SHA-256 + Apple Notarization (`spctl`) + `TeamIdentifier=T626DDUR47` before atomic swap & restart
+- **Day 5–7 Personal Trial Value Recap Banner**: Displays your own local audio hours, transcripts, meetings, and voiceprint count during the final 3 days of the 7-day trial with a calm 1-click upgrade link
+- **Web Console UI Polish**: Fixed `.topbar` `z-index` layering so the top-right **More** menu never clips behind the timeline card
+
 ## v0.0.7 (2026-12-22)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.47 MB` (`SHA-256: 236ee31c6ca6a828555987dc1622b1c0cc2a64e37a41bee69406faeda619cefb`)
