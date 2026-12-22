@@ -8,12 +8,12 @@
 
 <br />
 
-<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2">
+<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=3">
   <img src="./assets/preview-zh.jpg" alt="PobSense 60 秒全功能旗舰演示视频（点击播放）" width="880" />
 </a>
 
 **▶ 点击封面观看 60 秒全功能演示（5 语种原生配音）：**
-[简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=2) · [English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=2) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=2)
+[简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=3) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=3) · [English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=3) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=3) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=3)
 
 </div>
 
@@ -24,13 +24,13 @@
 ## 为什么做 PobSense？
 
 - **100% 本机离线，0 字节音频上传云端**：录音、语音转写、说话人声纹聚类与 MCP 检索全部运行在 Apple Silicon 本地芯片上。
-- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.29 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
+- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.36 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
 - **反月费绑架**：不内置云端 LLM 纪要，直接把干净上下文交给你的 Claude / ChatGPT / Cursor / DeepSeek。
 
-## 核心能力（`v0.0.5`）
+## 核心能力（`v0.0.6`）
 
-1. **右 `⌘` 五语种本地秒出字 + 右 `⌥` Retina 截屏**
-   - 按住右 `⌘` 实现约 `60ms` 温态离线听写，支持 **中文 / 英文 / 粤语 / 日语 / 韩语** 及双语混说，配透明悬浮实时字幕；
+1. **右 `⌘` 光标正上方实时离线字幕浮窗 + 右 `⌥` Retina 截屏**
+   - 按住右 `⌘` 说话时，当前输入光标正上方 `14 pt` 浮现深炭黑磨砂胶囊（`100% CoreML Local`），首次 `220 ms` / 周期 `280 ms` 端侧实时流式出字、全程零抢焦点，松手无闪烁直接落字并 `180 ms` 柔和淡出；支持 **中文 / 英文 / 粤语 / 日语 / 韩语** 及双语混说，菜单栏可一键切换回「极简底部微条」样式；
    - 轻按右 `⌥` 随时进行 Retina 区域截屏 / 录屏 / 录 GIF（可与说话并发）。
 2. **24 小时本地听觉时间轴 & 一键「复制给 AI」**
    - 语音密度 + 声学强度双曲线，点击任意时间戳即刻原声回放（内置防自回采租约）；
@@ -46,8 +46,8 @@
 
 - **系统要求**：macOS 15+ · Apple Silicon（M1 / M2 / M3 / M4）
 - **官网与完整视频演示**：https://pobbot.com/sense/?lang=zh-Hans
-- **公证 DMG 直链（`v0.0.5` · `3.29 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases) 下载）
-- **SHA-256**：`0cd38d35c4511551d912fa12d388afa648f5f668bc8649d94f03d93ad334baf9`
+- **公证 DMG 直链（`v0.0.6` · `3.36 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases) 下载）
+- **SHA-256**：`48b9a57becba7c16181d62fe9e7d253cf6ffc1c19fb3a79a756202f8d49c6ef7`
 
 ## 免费试用与授权说明
 

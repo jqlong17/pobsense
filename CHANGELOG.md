@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.0.6 (2026-12-22)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.36 MB` (`SHA-256: 48b9a57becba7c16181d62fe9e7d253cf6ffc1c19fb3a79a756202f8d49c6ef7`)
+- **Caret-Follow Live Caption HUD (New Default)**: Hold Right `⌘` to display a dark charcoal frosted capsule (`NSVisualEffectView` + mint waveform bars + `100% CoreML Local` badge) `14 pt` directly above your active text cursor or mouse pointer
+- **Ultra-Fast On-Device Streaming Preview**: `220 ms` first-token / `280 ms` periodic CoreML streaming captions with adaptive width (`340–560 pt`), 1–2 line auto-expansion, smooth tail scrolling, zero focus steal (`.nonactivatingPanel`), zero flicker on release, and `180 ms` soft fade-out
+- **Switchable Dual HUD Styles**: Toggle anytime between the new **Caret-Follow Live Caption** and classic **Minimal Bottom Pill** directly from the menu bar (fully localized in 5 languages)
+
 ## v0.0.5 (2026-12-21)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.29 MB` (`SHA-256: 0cd38d35c4511551d912fa12d388afa648f5f668bc8649d94f03d93ad334baf9`)

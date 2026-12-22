@@ -8,12 +8,12 @@
 
 <br />
 
-<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2">
+<a href="https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=3">
   <img src="./assets/preview-en.jpg" alt="PobSense 60s Full Feature Video Demo (Click to Watch)" width="880" />
 </a>
 
 **▶ Watch the 60s Full Product Film (5 Languages):**
-[English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=2) · [简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=2) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=2) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=2) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=2)
+[English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=3) · [简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=3) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=3) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=3) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=3)
 
 </div>
 
@@ -24,13 +24,13 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.29 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.36 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
 - **No Subscription Lock-in**: No forced cloud LLM summaries — hand clean context straight to Claude, Cursor, ChatGPT, or your local agent.
 
-## Key Capabilities (`v0.0.5`)
+## Key Capabilities (`v0.0.6`)
 
-1. **Hold Right `⌘` Offline 5-Language Dictation + Tap Right `⌥` Retina Capture**
-   - ~60ms warm local transcription across **English, Mandarin, Cantonese, Japanese, and Korean** (including mixed-language speech) with floating live captions;
+1. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
+   - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` right above your text cursor with `220 ms` streaming preview, zero focus steal, flicker-free commit on release, and instant switching back to the classic Minimal Bottom Pill in the menu bar — across **English, Mandarin, Cantonese, Japanese, and Korean** (including mixed-language speech);
    - Concurrent Retina region screenshot, screen recording, and GIF capture on Right `⌥`.
 2. **24-Hour Local Audio Timeline & 1-Click "Copy for AI"**
    - Speech density + acoustic energy curves with instant audio playback (protected against self-recapture loops);
@@ -46,8 +46,8 @@
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & 5-Language Video Demo**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.0.5` · `3.29 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases))
-- **SHA-256**: `0cd38d35c4511551d912fa12d388afa648f5f668bc8649d94f03d93ad334baf9`
+- **Direct Notarized DMG (`v0.0.6` · `3.36 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases))
+- **SHA-256**: `48b9a57becba7c16181d62fe9e7d253cf6ffc1c19fb3a79a756202f8d49c6ef7`
 
 ## Trial & Pricing
 
