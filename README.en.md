@@ -39,13 +39,13 @@
 3. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
    - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` above your text cursor (`220 ms` streaming preview, zero focus steal, 5 languages & mixed speech); tap Right `⌥` anytime for Retina screenshots, video, or GIFs.
 4. **2D Voiceprint Space & 1-Click Anonymous Bystander Mute**
-   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts; **`v0.1.0` adds excluded-speaker prototype deduplication and builtin-mic far-field gating** to dramatically cut redundant `Guest-N` profiles.
+   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts, with **excluded-speaker prototype deduplication and builtin-mic far-field gating** to dramatically cut redundant `Guest-N` profiles.
 5. **Upgraded On-Device ASR · Word-Boundary Shared Lexicon · Cross-Tab Instant Search**
-   - **New in `v0.1.0`**: Pure-English bilingual routing (eliminating Chinese hallucinations on English clips), `3.0s` sub-window sparse speech rescue, 10s VAD segment cap, and ASCII word-boundary + mixed-case `lexicon.toml` rules;
+   - **High-Accuracy Local ASR**: Pure-English bilingual routing (eliminating Chinese hallucinations on English clips), `3.0s` sub-window sparse speech rescue, 10s VAD segment cap, and ASCII word-boundary + mixed-case `lexicon.toml` rules;
    - Highlight misheard terms inline to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
 6. **30-Second Quick-Start Onboarding · Hardened Local Console · Verified Auto-Updater**
    - 5-locale Safari-Paper 3-step onboarding (live permission indicators, one-time SHA-256 verified ~208 MB CoreML offline model download with 0 bytes uploaded thereafter, and interactive Right `⌘` First-Win test box);
-   - **New in `v0.1.0`**: Local Web console hardened with loopback `Host` DNS-rebinding guard, constant-time auth token checks, and bounded JSON payloads, plus SHA-256 + Apple Notarization + Team ID verified 1-click updates.
+   - **Hardened Local Console**: Loopback `Host` DNS-rebinding guard, constant-time auth token checks, and bounded JSON payloads, plus SHA-256 + Apple Notarization + Team ID verified 1-click updates.
 
 ## Download & Requirements
 
