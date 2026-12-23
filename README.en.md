@@ -63,11 +63,11 @@ Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto you
 - **Direct Notarized DMG (`v0.1.3` · `3.76 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
 - **SHA-256**: `69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`
 
-## Trial & Pricing
+## Free Forever & Pro Pricing
 
-- **7-Day Full Pro Free Trial**: No account, no credit card required.
-- **Free Tier After Trial**: Keeps 50 short EN/ZH dictations per day + Retina screenshots + today's timeline.
-- **PobSense Pro Early Bird**: **$19 one-time (tax included)** ($29 standard, no monthly fee) for up to **3 personal Macs**, 1 year of updates + perpetual use of your version, and a **14-day no-questions-asked refund**.
+- **Free Forever (`$0`)**: Unlimited offline 5-language caret-follow voice typing (`Right ⌘`), one-key screenshots (`Right ⌥`), **recent 3-day** meeting timeline + basic markers + Copy for AI + local MCP writeback (`pobsense_save_meeting_minutes`), and a basic local lexicon (up to **20 entries**).
+- **7-Day Full Pro Free Trial**: No account, no credit card required on first launch. After expiry it **smoothly downgrades to Free Forever** (no lockout, no deleted history; background CoreML voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free).
+- **PobSense Pro Early Bird**: **`$9.99` one-time** (later `$19` standard · no subscriptions) — unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations. Supports up to **3 personal Macs**, includes 1 year of updates + perpetual use of your version, and a **14-day no-questions-asked refund**.
 
 ## Issues & Support
 

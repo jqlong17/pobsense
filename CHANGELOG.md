@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+- **Updated Pricing & Entitlement Model (Freemium + `$9.99` Early-Bird Pro)**:
+  - **Free Forever (`$0`)**: Unlimited offline 5-language caret-follow voice typing (`Right ⌘`), one-key screenshots (`Right ⌥`), **recent 3-day** meeting timeline with basic markers, Copy for AI, local MCP writeback (`pobsense_save_meeting_minutes`), and a basic local lexicon (up to **20 entries**)
+  - **Smooth Post-Trial Downgrade**: First launch includes a **7-day full Pro trial**; after expiry the app smoothly downgrades to Free Forever with no lockout and no deleted history (background CoreML voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free)
+  - **Pro Early Bird — `$9.99` One-Time** (later `$19` standard · no subscriptions): Unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations
+
 ## v0.1.3 (2026-12-23)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.76 MB` (`SHA-256: 69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`, Notary ID `58a8dc9b-4433-4f19-8ce6-15f60438059e`)
