@@ -67,7 +67,7 @@ Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto you
 
 - **Free Forever (`$0`)**: Unlimited offline 5-language caret-follow voice typing (`Right ⌘`), one-key screenshots (`Right ⌥`), **recent 3-day** meeting timeline + basic markers + Copy for AI + local MCP writeback (`pobsense_save_meeting_minutes`), and a basic local lexicon (up to **20 entries**).
 - **7-Day Full Pro Free Trial**: No account, no credit card required on first launch. After expiry it **smoothly downgrades to Free Forever** (no lockout, no deleted history; background CoreML voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free).
-- **PobSense Pro Early Bird**: **`$9.99` one-time** (later `$19` standard · no subscriptions) — unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations. Supports up to **3 personal Macs**, includes 1 year of updates + perpetual use of your version, and a **14-day no-questions-asked refund**.
+- **PobSense Pro Early Bird**: **`$9` one-time** (later `$19` standard · no subscriptions) — unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations. Supports up to **3 personal Macs**, includes 1 year of updates + perpetual use of your version, and a **14-day no-questions-asked refund**.
 
 ## Issues & Support
 
