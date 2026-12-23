@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.1.3 (2026-12-23)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.76 MB` (`SHA-256: 69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`, Notary ID `58a8dc9b-4433-4f19-8ce6-15f60438059e`)
+- **Live Meeting Copilot Preset (`会议进行中`) in Timeline → Copy for AI**:
+  - Streamlined Copy-for-AI prompt presets to 4 high-leverage modes across all 5 locales (**Live Meeting**, **Meeting Notes**, **Extract Ideas**, **Index Only**; removed redundant `Summary` preset) with a crisp single-row layout and automatic live recommendation whenever recording is active or an unclosed `meeting_start` marker exists today
+  - **Open-Ended Incremental Cursor & Anti-Bleed Anchor**: Emits open-ended lower-bound queries (`s.start_ms >= <anchor_ms>`) + incremental cursor template (`s.start_ms > <last_seen_ms>`, zero hardcoded `end_ms` / `BETWEEN`), prioritizing brushed range start → latest unclosed `meeting_start` marker → 15 minutes ago so earlier ended meetings never bleed in
+  - **Built-in Live Copilot Prompt & Post-Meeting Writeback**: Drives Claude / Cursor / Antigravity / Codex to track new speech every 60–90s, surface aligned conclusions, spot logical gaps, suggest 2–3 ready-to-ask follow-up questions, and save structured minutes via `pobsense_save_meeting_minutes` (or CLI fallback) when you say "meeting over"
+  - **Feature Video Walkthrough**: [中文演示 (1080p MP4)](https://dl.pobbot.com/pobsense/media/v013-feat6-zh.mp4) · [English Walkthrough (1080p MP4)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4)
+- **MCP `pobsense_timeline` Incremental Fetching**:
+  - Extended `pobsense_timeline` with optional `start_ms` (inclusive `>=`), `after_ms` (strict `>`), and `limit` parameters, returning cleaned segments (excluding echo bleed, folded backups, and muted voices) plus `cursor.last_seen_ms`
+
 ## v0.1.2 (2026-12-23)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.74 MB` (`SHA-256: f04d1950b14a681d715f3ac19e5da84ace5004a61934e2cea110e204c1d58a3b`, Notary ID `fa1824b0-ae6a-4718-a5e6-1c096e76f038`)

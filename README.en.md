@@ -24,12 +24,21 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.74 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.76 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
 - **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
 
-## Key Capabilities (`v0.1.2`)
+## Key Capabilities (`v0.1.3`)
 
-1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Roster & `@mention` Chips)**
+### Live Meeting Copilot (`New in v0.1.3`)
+
+Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto your active unclosed **Meeting Start** marker — isolating earlier calls — and exports an **open-ended incremental cursor** (`s.start_ms >= anchor` & `s.start_ms > <last_seen_ms>`, zero closed `end_ms`) in one click. Your local agent (Claude / Cursor / Antigravity) polls new speech incrementally to surface aligned conclusions, spot hidden risks, and suggest ready-to-ask follow-up questions — then writes structured minutes with `@owner` action items straight back via MCP the moment you say "meeting over."
+
+[![PobSense v0.1.3 Live Meeting Copilot Demo (Click to Play 1080p Video)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.jpg)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4)
+
+> Click the poster to watch the 21s 1080p walkthrough: [Live Meeting Copilot (MP4)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4) · [AI Minutes MCP Loop (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat3-en.mp4) · [Caret-Follow Dictation (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat1-en.mp4) · [Zoomable Timeline (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat2-en.mp4) · [2D Voiceprints & Mute (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat4-en.mp4) · [Lexicon Fix & Capture (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat5-en.mp4)
+
+1. **Live Meeting Copilot & AI Meeting Minutes Loop (Open-Ended Incremental Cursor + Safari Paper Desk + MCP Writeback)**
+   - **New in `v0.1.3` — Live Meeting Copilot**: Copy for AI automatically recommends **Live Meeting** when recording or an unclosed `Meeting Start` marker is active, emitting dual-channel MCP (`pobsense_timeline` `start_ms`/`after_ms`) + read-only SQLite incremental cursors with anti-bleed anchoring and 1-click post-meeting minutes writeback;
    - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; local agents (or `pobsense minutes save` CLI) write structured minutes straight back into PobSense's **Minutes** tab;
    - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF;
    - **New in `v0.1.1` — Safari-Paper v2.0 Console & Redesigned macOS Menu Bar**: De-noised inline `@mentions`, compact `2×2` hairline SVG action grid + live Outline (TOC) & TODO progress bar, unified Safari-Paper modals replacing all native browser prompts (with 1-click member quick-pick), zero-flash `?tab=...` reload routing, pure-index Copy-for-AI isolation with independent per-preset prompts, and a crisp SF-Symbol macOS menu bar with a live status header card & compact submenus.
@@ -51,8 +60,8 @@
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.1.2` · `3.74 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
-- **SHA-256**: `f04d1950b14a681d715f3ac19e5da84ace5004a61934e2cea110e204c1d58a3b`
+- **Direct Notarized DMG (`v0.1.3` · `3.76 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
+- **SHA-256**: `69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`
 
 ## Trial & Pricing
 
