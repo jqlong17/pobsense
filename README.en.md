@@ -24,15 +24,15 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.72 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.73 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
 - **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
 
-## Key Capabilities (`v0.1.0`)
+## Key Capabilities (`v0.1.1`)
 
 1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Roster & `@mention` Chips)**
    - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; local agents (or `pobsense minutes save` CLI) write structured minutes straight back into PobSense's **Minutes** tab;
    - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF;
-   - **New in `v0.1.0` — Roster Auto-Sync & Clickable `@mention` Filters**: Participants and `@owner` mentions sync automatically into the unified speaker directory (with directory-only badges), clickable `@mention` chips filter action items instantly, and clicking any name renames globally across all historical minutes and voiceprints.
+   - **New in `v0.1.1` — Safari-Paper v2.0 Console & Redesigned macOS Menu Bar**: De-noised inline `@mentions`, compact `2×2` hairline SVG action grid + live Outline (TOC) & TODO progress bar, unified Safari-Paper modals replacing all native browser prompts (with 1-click member quick-pick), zero-flash `?tab=...` reload routing, pure-index Copy-for-AI isolation with independent per-preset prompts, and a crisp SF-Symbol macOS menu bar with a live status header card & compact submenus.
 2. **Zoomable 24-Hour Timeline & Meeting Tagging Toolbar**
    - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, resizable canvas (`120–440px`), and bidirectional timeline ↔ transcript click sync;
    - Tag Meeting Start, Meeting End, or drag colored Meeting Range bands (plus custom tags) automatically persisted to SQLite, MCP, and Copy for AI.
@@ -51,8 +51,8 @@
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.1.0` · `3.72 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
-- **SHA-256**: `fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50`
+- **Direct Notarized DMG (`v0.1.1` · `3.73 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
+- **SHA-256**: `cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`
 
 ## Trial & Pricing
 

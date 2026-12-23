@@ -24,15 +24,15 @@
 ## 为什么做 PobSense？
 
 - **100% 本机离线，0 字节音频上传云端**：录音、语音转写、说话人声纹聚类与 MCP 检索全部运行在 Apple Silicon 本地芯片上。
-- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.72 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
+- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.73 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
 - **反月费绑架**：不锁死云端黑盒，也不把 AI 纪要散落在聊天框里——本地 Claude / Cursor / Agent 总结完后通过 MCP 自动写回你的本地纸面会议纪要库。
 
-## 核心能力（`v0.1.0`）
+## 核心能力（`v0.1.1`）
 
 1. **AI 会议纪要闭环（Safari 纸面阅读桌 + MCP 自动回写 + 参与人名录与 `@人名` 筛选）**
    - 时间轴一键 **「复制给 AI」**（默认首推「会议纪要」预设，自动携带 MCP 回写指令与会议起止边界），Claude / Cursor / 本地 Agent 总结后直接经 MCP（`pobsense_save_meeting_minutes`）或 `pobsense minutes save` CLI 写回「会议纪要」Tab；
    - 结构化呈现摘要、参会人、点击直达原声的时间范围、按议题分组的结论与可勾选 `@负责人` Todo；支持复制 Markdown、**复制富文本直贴飞书保格式**、生成高清分享长图 PNG 与印刷级 PDF 打印；
-   - **`v0.1.0` 名录自动同步与全站联动**：纪要中的参会人与 `@负责人` 自动同步至统一人物名录（区分已建声纹与仅名录人物），支持点击 `@人名` 芯片即时筛选待办与发言，任意一处改名自动同步全部历史纪要与声纹档案。
+   - **`v0.1.1` Safari-Paper v2.0 纸面体验与原生菜单栏全面焕新**：会议纪要正文 `@人名` 极简去噪、右侧紧凑 `2×2` 细线图标网格 + 本文大纲（TOC）与 TODO 进度联动；全站清零浏览器原生弹窗并升级为统一纸面模态框（支持一键替换已有成员）；刷新 `?tab=...` 实现 0 帧零闪烁；修复「复制给 AI」纯索引模式误带会议纪要/MCP 提示词并支持 4 预设独立记忆；macOS 菜单栏同步升级为实时状态头卡 + 单色 SF Symbols + 智能子菜单折叠。
 2. **24 小时可缩放时间轴 & 会议打点 / 划区间打标**
    - 滚轮以光标为中心缩放至 20 分钟（自适应 1 分钟柱状精度），支持「点选 / 平移」双工具、可调画布高度与时间轴 ↔ 转写流双向精准定位；
    - 顶部标签栏支持一键打「会议开始」「会议结束」「会议区间」或自定义单点/拖拽彩色区间带，自动写入 SQLite、MCP 与 AI 复制上下文。
@@ -51,8 +51,8 @@
 
 - **系统要求**：macOS 15+ · Apple Silicon（M1 / M2 / M3 / M4）
 - **官网与完整视频演示**：https://pobbot.com/sense/?lang=zh-Hans
-- **公证 DMG 直链（`v0.1.0` · `3.72 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载）
-- **SHA-256**：`fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50`
+- **公证 DMG 直链（`v0.1.1` · `3.73 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载）
+- **SHA-256**：`cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`
 
 ## 免费试用与授权说明
 

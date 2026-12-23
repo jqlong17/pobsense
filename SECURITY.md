@@ -12,8 +12,8 @@
 Verify a downloaded DMG locally at any time:
 
 ```bash
-shasum -a 256 PobSense-0.1.0-arm64.dmg
-# Expected (v0.1.0): fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50
+shasum -a 256 PobSense-0.1.1-arm64.dmg
+# Expected (v0.1.1): cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86
 ```
 
 ## Supported Versions
@@ -22,8 +22,8 @@ Security fixes are delivered to the latest release line:
 
 | Version | Supported |
 | --- | --- |
-| `0.1.0` (latest) | :white_check_mark: |
-| `< 0.1.0` | :x: (please upgrade to latest) |
+| `0.1.1` (latest) | :white_check_mark: |
+| `< 0.1.1` | :x: (please upgrade to latest) |
 
 ## Reporting a Vulnerability
 

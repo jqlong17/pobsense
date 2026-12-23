@@ -1,5 +1,20 @@
 # Changelog
 
+## v0.1.1 (2026-12-23)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.73 MB` (`SHA-256: cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`, Notary ID `02a85110-b0fd-4404-b260-8700505b203a`)
+- **Safari-Paper v2.0 Full Web Console Redesign**:
+  - **Meeting Minutes Desk**: De-noised inline `@mention` links (calm dotted ink-blue underline with hover tint), floating paper sheet directly on the `#ededf0` desk (removed double-boxed outer frame), numbered `01` topic chips, lead-phrase bolding on long bullets, compact `2×2` monochrome hairline SVG action grid, and a live right-rail **Outline (TOC) + TODO Progress** companion with scroll-spy
+  - **Timeline, Speakers & Lexicon Tabs**: Unified `1520px` centered width parity across all 4 tabs, single-CTA focus scarcity with native macOS floating-white `.seg-ctrl.seg-soft` segmented controls, non-wrapping 2D Voiceprint legend, pixel-aligned Lexicon headers, and calm `.btn-danger-ghost` row delete actions
+- **Unified Safari-Paper Modals & Zero-Flash Tab Routing**:
+  - Replaced all 9 native `window.prompt` / `window.confirm` browser alerts with a unified `#spDialogMask` modal (supports `Enter`/`Esc` and 1-click existing-member replacement pills on person rename)
+  - Added synchronous `<head>` `data-boot-tab` routing lock so reloading `?tab=minutes` / `?tab=speakers` / `?tab=lexicon` paints with **0-frame flash**
+- **Copy-for-AI Pure-Index Fix & Independent Per-Preset Prompts**:
+  - Fixed `Index Only` (`纯索引`) and `Summary` (`通用整理`) presets leaking meeting-minutes or MCP/CLI writeback instructions — only `Meeting Notes` attaches MCP/CLI writeback; `Index Only` emits strictly the time-slice index & read-only SQL command
+  - Added independent per-preset prompt persistence (`localStorage`) with per-tab **Reset default**, fixed preset-switch popover dismissal, and added 5-locale × 4-preset automated regression tests
+- **macOS Native Menu Bar Redesign**:
+  - Replaced the 22-row flat text dropdown with a Safari-Paper live status header card (emerald/gray dot, monospaced tabular runtime & audio source), native monochrome macOS SF Symbols on every action, and 3 clean submenus (**Voice & Dictation**, **Appearance & Preferences**, **Permissions & Guide**)
+
 ## v0.1.0 (2026-12-23)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.72 MB` (`SHA-256: fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50`, Notary ID `b5510f85-3610-4844-8e78-760a658af299`)
