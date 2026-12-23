@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.0 (2026-12-23)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.72 MB` (`SHA-256: fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50`, Notary ID `b5510f85-3610-4844-8e78-760a658af299`)
+- **On-Device ASR Accuracy & Audio Pipeline Upgrade**: Added pure-English bilingual Whisper routing (preserving pure-EN phrasing without Chinese hallucination), `>= 4.0s` sparse CTC `3.0s` sub-window rescue, ASCII word-boundary & mixed-case lexicon matching, excluded-speaker prototype deduplication, 10s VAD segment cap, and builtin-mic far-field dual `p90/p50` RMS gating
+- **Meeting Minutes Roster Auto-Sync & Clickable `@mention` UI**: Automatically syncs meeting participants and `@owner` mentions into the speaker roster with `has_voiceprint` flags, adds directory-only badges and clickable `@mention` filter chips in the Safari-Paper Web Console, and exposes `pobsense minutes save/list` CLI commands
+- **Local Web Console Security Hardening**: Added loopback `Host` header guard (anti-DNS-rebinding), constant-time auth token comparison, and bounded JSON request body limits on the local Web HTTP server
+- **Isolated Data Directory & QA Harness**: Isolated custom `--data-dir` from iCloud shared `lexicon.toml` sync and unified version `0.1.0` across Rust workspace, daemon, Swift app bundle, and DMG
+
 ## v0.0.9 (2026-12-22)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.67 MB` (`SHA-256: c221b5053decd1ba64c0f7c0183cbf55e99adbac433311bf96a58260a07fb8ef`)
