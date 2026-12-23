@@ -24,10 +24,10 @@
 ## 为什么做 PobSense？
 
 - **100% 本机离线，0 字节音频上传云端**：录音、语音转写、说话人声纹聚类与 MCP 检索全部运行在 Apple Silicon 本地芯片上。
-- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.73 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
+- **极轻原生体积**：Apple Developer ID 签名公证 DMG 仅 **3.74 MB**（零 Electron）；空闲常驻约 **60 MB** 内存，CoreML 推理进程停用 60 秒自动退出释放。
 - **反月费绑架**：不锁死云端黑盒，也不把 AI 纪要散落在聊天框里——本地 Claude / Cursor / Agent 总结完后通过 MCP 自动写回你的本地纸面会议纪要库。
 
-## 核心能力（`v0.1.1`）
+## 核心能力（`v0.1.2`）
 
 1. **AI 会议纪要闭环（Safari 纸面阅读桌 + MCP 自动回写 + 参与人名录与 `@人名` 筛选）**
    - 时间轴一键 **「复制给 AI」**（默认首推「会议纪要」预设，自动携带 MCP 回写指令与会议起止边界），Claude / Cursor / 本地 Agent 总结后直接经 MCP（`pobsense_save_meeting_minutes`）或 `pobsense minutes save` CLI 写回「会议纪要」Tab；
@@ -51,8 +51,8 @@
 
 - **系统要求**：macOS 15+ · Apple Silicon（M1 / M2 / M3 / M4）
 - **官网与完整视频演示**：https://pobbot.com/sense/?lang=zh-Hans
-- **公证 DMG 直链（`v0.1.1` · `3.73 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载）
-- **SHA-256**：`cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`
+- **公证 DMG 直链（`v0.1.2` · `3.74 MB`）**：https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg（亦可从右侧 [Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载）
+- **SHA-256**：`f04d1950b14a681d715f3ac19e5da84ace5004a61934e2cea110e204c1d58a3b`
 
 ## 免费试用与授权说明
 

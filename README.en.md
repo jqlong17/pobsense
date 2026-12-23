@@ -24,10 +24,10 @@
 ## Why PobSense?
 
 - **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.73 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
+- **Tiny Native Footprint**: Apple-notarized DMG is **3.74 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
 - **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
 
-## Key Capabilities (`v0.1.1`)
+## Key Capabilities (`v0.1.2`)
 
 1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Roster & `@mention` Chips)**
    - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; local agents (or `pobsense minutes save` CLI) write structured minutes straight back into PobSense's **Minutes** tab;
@@ -51,8 +51,8 @@
 
 - **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.1.1` · `3.73 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
-- **SHA-256**: `cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`
+- **Direct Notarized DMG (`v0.1.2` · `3.74 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
+- **SHA-256**: `f04d1950b14a681d715f3ac19e5da84ace5004a61934e2cea110e204c1d58a3b`
 
 ## Trial & Pricing
 

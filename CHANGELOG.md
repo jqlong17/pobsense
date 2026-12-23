@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.2 (2026-12-23)
+
+- **Apple Developer ID Signed & Notarized DMG**: `3.74 MB` (`SHA-256: f04d1950b14a681d715f3ac19e5da84ace5004a61934e2cea110e204c1d58a3b`, Notary ID `fa1824b0-ae6a-4718-a5e6-1c096e76f038`)
+- **One-Time Online Tracked Invite Code Redemption (`POBS-INV-XXXX-XXXX`)**:
+  - Direct/DMG builds now support one-time online invite codes (`POBS-INV-...`) that redeem **once** against `https://pobbot.com/api/invite/redeem` upon activation, then persist locally in Keychain and run **100% offline forever after** (deactivation clears local storage with zero external requests)
+  - Full backward compatibility with existing zero-network offline VIP invite codes (`POBS-VIP-...`) and paid Creem license keys; strictly isolated from Mac App Store builds (`#if !POBSENSE_MAS`)
+
 ## v0.1.1 (2026-12-23)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.73 MB` (`SHA-256: cb7c3782e455902bdc4b05c813d4c0f895d9af92569e13e6874c4cf81b6a2c86`, Notary ID `02a85110-b0fd-4404-b260-8700505b203a`)
