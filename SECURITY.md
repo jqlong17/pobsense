@@ -5,13 +5,15 @@
 **PobSense** is engineered from the ground up so your audio never leaves your Mac:
 
 - **Zero Audio Uploads**: Microphone capture, system audio capture, CoreML speech recognition, 192-D speaker voiceprints, and local read-only MCP queries execute 100% on-device on Apple Silicon.
-- **Code Signing & Apple Notarization**: Every official macOS `.dmg` release distributed through [GitHub Releases](https://github.com/jqlong17/pobsense/releases) and `https://dl.pobbot.com/pobsense/` is signed with our Apple Developer ID certificate, notarized by Apple, and stapled (`spctl -a -vv`).
-- **SHA-256 Verification**: Every release publishes an exact SHA-256 checksum in both the GitHub Release notes and `https://dl.pobbot.com/pobsense/latest.json`.
+- **Hardened Local Web Console (`v0.1.0+`)**: The on-demand local console binds strictly to `127.0.0.1` with loopback `Host` header validation (anti-DNS-rebinding), constant-time token comparison, and bounded JSON request body limits.
+- **Code Signing & Apple Notarization**: Every official macOS `.dmg` release distributed through [GitHub Releases](https://github.com/jqlong17/pobsense/releases) and `https://dl.pobbot.com/pobsense/` is signed with our Apple Developer ID certificate (`T626DDUR47`), notarized by Apple, and stapled (`spctl -a -vv`).
+- **SHA-256 Verification**: Every release publishes an exact SHA-256 checksum in both the GitHub Release notes and `https://dl.pobbot.com/pobsense/latest.json` (and the built-in Direct auto-updater verifies SHA-256 + `spctl` + Team ID before swapping).
 
 Verify a downloaded DMG locally at any time:
 
 ```bash
-shasum -a 256 PobSense-0.0.6-arm64.dmg
+shasum -a 256 PobSense-0.1.0-arm64.dmg
+# Expected (v0.1.0): fd4aacd3471a0c02033d0242726912f537bbd92a99e7933086a27c6703496f50
 ```
 
 ## Supported Versions
@@ -20,8 +22,8 @@ Security fixes are delivered to the latest release line:
 
 | Version | Supported |
 | --- | --- |
-| `0.0.6` (latest) | :white_check_mark: |
-| `< 0.0.6` | :x: (please upgrade to latest) |
+| `0.1.0` (latest) | :white_check_mark: |
+| `< 0.1.0` | :x: (please upgrade to latest) |
 
 ## Reporting a Vulnerability
 

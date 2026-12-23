@@ -29,21 +29,23 @@
 
 ## Key Capabilities (`v0.1.0`)
 
-1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Rich Share)**
-   - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; your local agent writes structured minutes straight back into PobSense's **Minutes** tab (summary, clickable audio-jump range, topic-grouped conclusions, checkable `@owner` + due-date Todos);
-   - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF; click any participant or `@owner` to rename globally across all historical minutes and speaker voiceprints.
+1. **AI Meeting Minutes Loop (Safari Paper Desk + Local MCP Writeback + Roster & `@mention` Chips)**
+   - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; local agents (or `pobsense minutes save` CLI) write structured minutes straight back into PobSense's **Minutes** tab;
+   - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF;
+   - **New in `v0.1.0` — Roster Auto-Sync & Clickable `@mention` Filters**: Participants and `@owner` mentions sync automatically into the unified speaker directory (with directory-only badges), clickable `@mention` chips filter action items instantly, and clicking any name renames globally across all historical minutes and voiceprints.
 2. **Zoomable 24-Hour Timeline & Meeting Tagging Toolbar**
    - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, resizable canvas (`120–440px`), and bidirectional timeline ↔ transcript click sync;
    - Tag Meeting Start, Meeting End, or drag colored Meeting Range bands (plus custom tags) automatically persisted to SQLite, MCP, and Copy for AI.
 3. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
    - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` above your text cursor (`220 ms` streaming preview, zero focus steal, 5 languages & mixed speech); tap Right `⌥` anytime for Retina screenshots, video, or GIFs.
 4. **2D Voiceprint Space & 1-Click Anonymous Bystander Mute**
-   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts.
-5. **Highlight-to-Fix Shared Lexicon & Cross-Tab Instant Search**
-   - Highlight misheard terms to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
-6. **On-Device ASR Accuracy Upgrade · Minutes Roster Sync · Hardened Local Console (`v0.1.0`)**
-   - Upgraded local ASR with pure-English bilingual routing, `>= 4.0s` sparse speech `3.0s` sub-window rescue, ASCII word-boundary & mixed-case lexicon rules, 10s VAD cap, and builtin-mic far-field `p90/p50` gating;
-   - Added automatic meeting minutes roster sync, clickable `@mention` filter chips, hardened loopback `Host` & constant-time auth for the local Web console, plus 5-locale 30-second onboarding and SHA-256 + Apple Notarization + Team ID verified auto-updates.
+   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts; **`v0.1.0` adds excluded-speaker prototype deduplication and builtin-mic far-field gating** to dramatically cut redundant `Guest-N` profiles.
+5. **Upgraded On-Device ASR · Word-Boundary Shared Lexicon · Cross-Tab Instant Search**
+   - **New in `v0.1.0`**: Pure-English bilingual routing (eliminating Chinese hallucinations on English clips), `3.0s` sub-window sparse speech rescue, 10s VAD segment cap, and ASCII word-boundary + mixed-case `lexicon.toml` rules;
+   - Highlight misheard terms inline to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
+6. **30-Second Quick-Start Onboarding · Hardened Local Console · Verified Auto-Updater**
+   - 5-locale Safari-Paper 3-step onboarding (live permission indicators, one-time SHA-256 verified ~208 MB CoreML offline model download with 0 bytes uploaded thereafter, and interactive Right `⌘` First-Win test box);
+   - **New in `v0.1.0`**: Local Web console hardened with loopback `Host` DNS-rebinding guard, constant-time auth token checks, and bounded JSON payloads, plus SHA-256 + Apple Notarization + Team ID verified 1-click updates.
 
 ## Download & Requirements
 
