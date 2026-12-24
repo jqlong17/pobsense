@@ -1,6 +1,8 @@
 <div align="center">
 
 # PobSense
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jqlong17-pobsense-f12a4867/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jqlong17-pobsense-f12a4867)
+
 
 **给任何 AI 装上的 Mac 本地感官外设：离线听写 · 24h 可缩放时间轴与会议打点 · AI 会议纪要 MCP 自动回写 · 2D 声纹空间**
 

@@ -1,6 +1,8 @@
 <div align="center">
 
 # PobSense
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jqlong17-pobsense-f12a4867/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jqlong17-pobsense-f12a4867)
+
 
 **Local eyes & ears for any AI on Mac — 220ms caret-follow offline dictation, zoomable 24h timeline with meeting markers, AI Meeting Minutes MCP loop & 2D Voiceprint Space**
 
