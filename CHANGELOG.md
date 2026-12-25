@@ -10,12 +10,9 @@
   - Safari 纸面会议纪要自动嵌入该时段关键抓拍画面（2 列画廊 + 右侧大纲目录）；
   - 自动变帧差分阈值提升至 `6.5%` 并增加 `12 秒` 冷却期，避免同句重复抓拍。
 
-### Added
-- **菜单栏「实验功能 → 个人唇语数据实验室（实验）」**：以独立伴生包 `PobLipLab.app` 随官网直装 DMG 打包（外层 `PobSense.app` 零摄像头权限），仅在本地 `~/.pobsense-lip-lab/` 保存 `96×96` 灰度嘴部 ROI，新增息屏/合盖/锁屏/离席 3 分钟自动熄灯释放内存护栏及隐私/开源训练引导卡。
-
 ### Artifacts
-- `PobSense-0.1.13-arm64.dmg`（`249,930,782` 字节 / 239 MB，Apple Developer ID 公证盖章）
-- SHA-256: `e35fd0196f66430f1907475682c135ff1b143328fc1e26c72e8baf8b0a565dd4`
+- `PobSense-0.1.13-arm64.dmg`（`249,776,972` 字节 / `239 MB`，全内置离线模型，Apple Developer ID 公证盖章，Notary ID `9217f00b-e1d9-493d-b2f9-d2aa4fa6ca9a`）
+- SHA-256: `772621f556bf8ad5e5a6545fa6f2db4c4e752dff97fd9bb067377412d6a9431d`
 
 ## [Unreleased]
 

@@ -2,7 +2,7 @@
 
 # PobSense
 
-**Local eyes & ears for any AI on Mac — 220ms caret-follow offline dictation, zoomable 24h timeline with meeting markers, AI Meeting Minutes MCP loop & 2D Voiceprint Space**
+**All-in-one local eyes & ears for any AI on Mac — built-in offline models, compact caret-follow dictation, Retina red-box screenshots, zoomable 24h timeline + OCR, Safari-Paper MCP minutes & 2D Voiceprint Space**
 
 [English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download Notarized DMG](https://pobbot.com/dl/pobsense)
 
@@ -12,7 +12,7 @@
   <img src="./assets/preview-en.jpg" alt="PobSense 60s Full Feature Video Demo (Click to Watch)" width="880" />
 </a>
 
-**▶ Watch the 60s Full Product Film (5 Languages):**
+**Watch the 60s Full Product Film (5 Languages):**
 [English](https://dl.pobbot.com/pobsense/media/demo-16x9-en.mp4?v=3) · [简体中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zh.mp4?v=3) · [繁體中文](https://dl.pobbot.com/pobsense/media/demo-16x9-zhtw.mp4?v=3) · [日本語](https://dl.pobbot.com/pobsense/media/demo-16x9-ja.mp4?v=3) · [한국어](https://dl.pobbot.com/pobsense/media/demo-16x9-ko.mp4?v=3)
 
 </div>
@@ -23,51 +23,52 @@
 
 ## Why PobSense?
 
-- **100% Offline, 0 Bytes Uploaded**: Audio capture, speech recognition, speaker voiceprints, and MCP queries all run locally on Apple Silicon.
-- **Tiny Native Footprint**: Apple-notarized DMG is **3.76 MB** (zero Electron). Idle RAM is **~60 MB**, and the CoreML inference worker auto-unloads to `0 MB` after 60s of inactivity.
-- **No Subscription Lock-in, Full AI Minutes Loop**: Never lose AI meeting notes in chat threads — Claude, Cursor, or any local agent writes structured minutes right back into PobSense's local Safari Paper desk via MCP.
+- **100% Offline, 0 Bytes Uploaded**: Dual-track audio capture, speech recognition, speaker voiceprint clustering, visual OCR, and MCP queries all execute locally on Apple Silicon — with zero recording bots entering your calls.
+- **All-in-One Built-In Offline Models (`239 MB`)**: The Apple Developer ID signed & notarized DMG bundles SenseVoice ASR, Silero VAD, and CAM++ voiceprint models right inside `PobSense.app` for zero post-install downloads. Pure native footprint (zero Electron) with **~60 MB** idle RAM; the CoreML inference worker auto-unloads after 60s of inactivity.
+- **No Subscription Lock-in, Full Local MCP Loop**: Never lose AI meeting summaries inside chat windows — Claude, Cursor, or any local agent writes structured, illustrated minutes directly back into PobSense's local Safari-Paper desk via MCP.
 
-## Key Capabilities (`v0.1.3`)
+## Key Capabilities (`v0.1.13`)
 
-### Live Meeting Copilot (`New in v0.1.3`)
+### Live Meeting Copilot & Illustrated Paper Minutes
 
-Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto your active unclosed **Meeting Start** marker — isolating earlier calls — and exports an **open-ended incremental cursor** (`s.start_ms >= anchor` & `s.start_ms > <last_seen_ms>`, zero closed `end_ms`) in one click. Your local agent (Claude / Cursor / Antigravity) polls new speech incrementally to surface aligned conclusions, spot hidden risks, and suggest ready-to-ask follow-up questions — then writes structured minutes with `@owner` action items straight back via MCP the moment you say "meeting over."
+Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto your active unclosed **Meeting Start** marker — isolating earlier calls — and exports an **open-ended incremental cursor** (`start_ms >= anchor` & `start_ms > <last_seen_ms>`, zero closed `end_ms`) in one click. Your local agent (Claude / Cursor / Antigravity) polls new speech incrementally to surface aligned conclusions, spot hidden risks, and suggest ready-to-ask follow-up questions — then writes structured minutes with `@owner` todos and captured slide thumbnails straight back via MCP when you wrap up.
 
-[![PobSense v0.1.3 Live Meeting Copilot Demo (Click to Play 1080p Video)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.jpg)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4)
+[![PobSense Live Meeting Copilot Demo (Click to Play 1080p Video)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.jpg)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4)
 
-> Click the poster to watch the 21s 1080p walkthrough: [Live Meeting Copilot (MP4)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4) · [AI Minutes MCP Loop (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat3-en.mp4) · [Caret-Follow Dictation (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat1-en.mp4) · [Zoomable Timeline (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat2-en.mp4) · [2D Voiceprints & Mute (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat4-en.mp4) · [Lexicon Fix & Capture (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat5-en.mp4)
+> Click the poster to watch 1080p feature walkthroughs: [Live Meeting Copilot (MP4)](https://dl.pobbot.com/pobsense/media/v013-feat6-en.mp4) · [AI Minutes MCP Loop (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat3-en.mp4) · [Caret-Follow Dictation (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat1-en.mp4) · [Zoomable Timeline (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat2-en.mp4) · [2D Voiceprints & Mute (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat4-en.mp4) · [Lexicon Fix & Capture (MP4)](https://dl.pobbot.com/pobsense/media/v007-feat5-en.mp4)
 
-1. **Live Meeting Copilot & AI Meeting Minutes Loop (Open-Ended Incremental Cursor + Safari Paper Desk + MCP Writeback)**
-   - **New in `v0.1.3` — Live Meeting Copilot**: Copy for AI automatically recommends **Live Meeting** when recording or an unclosed `Meeting Start` marker is active, emitting dual-channel MCP (`pobsense_timeline` `start_ms`/`after_ms`) + read-only SQLite incremental cursors with anti-bleed anchoring and 1-click post-meeting minutes writeback;
-   - 1-click **Copy for AI** defaults to the Meeting Minutes preset with MCP writeback instructions (`pobsense_save_meeting_minutes`) and meeting boundary tags; local agents (or `pobsense minutes save` CLI) write structured minutes straight back into PobSense's **Minutes** tab;
-   - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF;
-   - **New in `v0.1.1` — Safari-Paper v2.0 Console & Redesigned macOS Menu Bar**: De-noised inline `@mentions`, compact `2×2` hairline SVG action grid + live Outline (TOC) & TODO progress bar, unified Safari-Paper modals replacing all native browser prompts (with 1-click member quick-pick), zero-flash `?tab=...` reload routing, pure-index Copy-for-AI isolation with independent per-preset prompts, and a crisp SF-Symbol macOS menu bar with a live status header card & compact submenus.
-2. **Zoomable 24-Hour Timeline & Meeting Tagging Toolbar**
-   - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, resizable canvas (`120–440px`), and bidirectional timeline ↔ transcript click sync;
-   - Tag Meeting Start, Meeting End, or drag colored Meeting Range bands (plus custom tags) automatically persisted to SQLite, MCP, and Copy for AI.
-3. **Hold Right `⌘` Caret-Follow Live Caption HUD + Tap Right `⌥` Retina Capture**
-   - Hold Right `⌘` to float a frosted charcoal live-caption capsule (`100% CoreML Local`) `14 pt` above your text cursor (`220 ms` streaming preview, zero focus steal, 5 languages & mixed speech); tap Right `⌥` anytime for Retina screenshots, video, or GIFs.
-4. **2D Voiceprint Space & 1-Click Anonymous Bystander Mute**
-   - Local CAM++ speaker matching (`>= 1.8s`), plotted as "1 person = 1 star" in 2D space. Mute nearby open-office chatter in one click so it vanishes from your timeline and AI prompts, with **excluded-speaker prototype deduplication and builtin-mic far-field gating** to dramatically cut redundant `Guest-N` profiles.
-5. **Upgraded On-Device ASR · Word-Boundary Shared Lexicon · Cross-Tab Instant Search**
-   - **High-Accuracy Local ASR**: Pure-English bilingual routing (eliminating Chinese hallucinations on English clips), `3.0s` sub-window sparse speech rescue, 10s VAD segment cap, and ASCII word-boundary + mixed-case `lexicon.toml` rules;
-   - Highlight misheard terms inline to save into shared `lexicon.toml` and retroactively fix today's log; unified search highlights matches across Timeline, Speakers, Lexicon, and Meeting Minutes.
-6. **30-Second Quick-Start Onboarding · Hardened Local Console · Verified Auto-Updater**
-   - 5-locale Safari-Paper 3-step onboarding (live permission indicators, one-time SHA-256 verified ~208 MB CoreML offline model download with 0 bytes uploaded thereafter, and interactive Right `⌘` First-Win test box);
-   - **Hardened Local Console**: Loopback `Host` DNS-rebinding guard, constant-time auth token checks, and bounded JSON payloads, plus SHA-256 + Apple Notarization + Team ID verified 1-click updates.
+1. **Refined Compact `13pt` Right-`⌘` Caret-Follow Dictation HUD + Right-`⌥` Retina Red-Box Capture**
+   - **Refined in `v0.1.13`**: Hold Right `⌘` to float a crisp native `13pt` frosted charcoal capsule (`240–380 × 52–70 pt`, ~50% smaller footprint with a calmer waveform and header) directly above your active text cursor (`220 ms` local CoreML streaming across 5 languages & mixed speech, zero focus steal; switchable to the classic bottom pill anytime);
+   - **Retina Red-Box Annotations**: Tap Right `⌥` on any display for Retina region screenshots, video, or GIFs, with built-in **Box (`R`)** and **Undo (`⌘Z` / `Delete`)** `#EB2929` multi-box annotations composited at full native Retina resolution.
+2. **Live Meeting Copilot & Illustrated Safari-Paper Meeting Minutes (Local MCP Loop)**
+   - 1-click **Copy for AI** automatically recommends **Live Meeting** when recording or an unclosed `Meeting Start` marker is active, emitting dual-channel MCP (`pobsense_timeline` `start_ms`/`after_ms`) + read-only SQLite incremental cursors with anti-bleed anchoring;
+   - Local agents (or `pobsense minutes save` CLI) write structured minutes back via `pobsense_save_meeting_minutes` into the Safari-Paper v2.0 desk — complete with de-noised `@mentions`, clickable audio-jump ranges, topic conclusions, checkable `@owner` todos, an **auto-matched 2-column captured slide gallery**, and a live right-rail Outline (TOC) & TODO progress companion;
+   - Export via Markdown, **Rich Text** (paste cleanly into Feishu / Lark / Notion), high-res Share PNG, or print-ready PDF, with atomic global person rename sync.
+3. **Zoomable 24-Hour Timeline + Visual Capture & Offline Apple Vision OCR (Beta)**
+   - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, bidirectional timeline ↔ transcript sync, and 1-click Meeting Start / End / Range tagging persisted to SQLite, MCP, and Copy for AI;
+   - **Upgraded in `v0.1.13`**: ScreenCaptureKit meeting-window capture renders `72×44px` rounded inline thumbnails with `360px` hover previews; offline Apple Vision OCR skips macOS window-chrome/traffic-light bars and filters icon noise; includes a **`Has Frames (N)`** filter pill, OCR full-text search, a `6.5%` diff threshold + `12s` auto-capture cooldown, and the zero-vision-token `pobsense_visual_frames` MCP tool.
+4. **Upgraded 2D Voiceprint Space & Speaker Diarization**
+   - On-device 192-D CAM++ speaker matching plotted as "1 person = 1 star" in 2D space, featuring bounded-inertia EMA prototype adaptation across mic/room switches and `AudioTrack::Mic`-only owner matching with nearby-colleague veto protection;
+   - Count-sorted Speakers directory with inline `Assign` / `Rename`, bidirectional speaker ↔ transcript feed sync, 4-layer CAM++ Top-3 acoustic recommendation chips (with real similarity scores & double-click confirm), and 1-click anonymous bystander mute for open offices.
+5. **Upgraded On-Device ASR · Offline Pinyin Fuzzy Search · Shared Lexicon · System-Language Sync**
+   - Bilingual pure-English routing, `3.0s` sparse speech rescue, adaptive low-gain headset normalization, and automatic owner voiceprint seeding from Right-`⌘` dictation;
+   - Sub-millisecond offline pinyin/homophone/fuzzy-syllable live search across all confirmed speakers and meeting participants; highlight-to-fix shared `lexicon.toml` (ASCII word-boundary & mixed-case aware) with instant same-day backfill;
+   - Full 5-locale UI (`en`, `zh-Hans`, `zh-Hant`, `ja`, `ko`) with automatic macOS system-language synchronization.
+6. **Hardened Local Console & Triple-Verified Direct Auto-Updater**
+   - Local Web Console binds strictly to `127.0.0.1` with loopback `Host` DNS-rebinding guard, constant-time auth checks, and bounded JSON payload limits; Direct builds verify `SHA-256` + Apple Notarization (`spctl`) + Team ID before atomic 1-click updates.
 
 ## Download & Requirements
 
-- **Requirements**: macOS 15+ · Apple Silicon (M1 / M2 / M3 / M4)
+- **Requirements**: macOS 15.0+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.1.3` · `3.76 MB`)**: https://dl.pobbot.com/pobsense/PobSense-latest-arm64.dmg (also available under [Releases](https://github.com/jqlong17/pobsense/releases/latest))
-- **SHA-256**: `69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`
+- **Direct Notarized DMG (`v0.1.13` · `239 MB`, offline models built in)**: https://pobbot.com/dl/pobsense (also available under [GitHub Releases](https://github.com/jqlong17/pobsense/releases/latest) as `PobSense-0.1.13-arm64.dmg`)
+- **SHA-256**: `772621f556bf8ad5e5a6545fa6f2db4c4e752dff97fd9bb067377412d6a9431d`
 
 ## Free Forever & Pro Pricing
 
-- **Free Forever (`$0`)**: Unlimited offline 5-language caret-follow voice typing (`Right ⌘`), one-key screenshots (`Right ⌥`), **recent 3-day** meeting timeline + basic markers + Copy for AI + local MCP writeback (`pobsense_save_meeting_minutes`), and a basic local lexicon (up to **20 entries**).
-- **7-Day Full Pro Free Trial**: No account, no credit card required on first launch. After expiry it **smoothly downgrades to Free Forever** (no lockout, no deleted history; background CoreML voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free).
-- **PobSense Pro Early Bird**: **`$9` one-time** (later `$19` standard · no subscriptions) — unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations. Supports up to **3 personal Macs**, includes 1 year of updates + perpetual use of your version, and a **14-day no-questions-asked refund**.
+- **Free Forever (`$0`)**: Unlimited offline 5-language caret-follow voice typing (`Right ⌘`), one-key Retina screenshots with red-box annotations (`Right ⌥`), **recent 3-day** meeting timeline + basic markers + Copy for AI + local MCP writeback (`pobsense_save_meeting_minutes`), and a basic local lexicon (up to **20 entries**).
+- **7-Day Full Pro Free Trial**: No account, no credit card required on first launch. After expiry it **smoothly downgrades to Free Forever** (no lockout, no deleted history; background voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free).
+- **PobSense Pro Early Bird**: **`$9` one-time** (`$19` standard · no subscriptions) — unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu/Lark/Notion, PNG long image, PDF), and unlimited lexicon & inline annotations. Supports up to **3 personal Macs**, includes **perpetual free updates**, and a **14-day no-questions-asked refund**.
 
 ## Issues & Support
 
