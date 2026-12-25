@@ -7,6 +7,29 @@
   - **Smooth Post-Trial Downgrade**: First launch includes a **7-day full Pro trial**; after expiry the app smoothly downgrades to Free Forever with no lockout and no deleted history (background CoreML voiceprint embedding runs only in Trial/Pro to save CPU and battery on Free)
   - **Pro Early Bird — `$9` One-Time** (later `$19` standard · no subscriptions): Unlocks 2D Voiceprint Space & Speaker Diarization (mute nearby coworker, global rename sync), unlimited history & full search, professional exports (Rich Text for Feishu, PNG long image, PDF), and unlimited lexicon & inline annotations
 
+## v0.1.12 (2026-12-25)
+
+- **Apple Developer ID Signed & Notarized DMG**: `239 MB` all-in-one offline edition (`SHA-256: f7e9547dc4217ce19e09efa9630cc2435ec22d34e3f9224ef5b2a1c4bd30b723`, Notary ID `a4dd91d0-6a03-4526-adfe-15ff0f4493d3`)
+- **Meeting Window / Screen Capture + Offline Apple Vision OCR + Zero-Vision-Token MCP**:
+  - Added Timeline **Capture Frame** toolbar picker powered by macOS ScreenCaptureKit with concurrent 320px live thumbnails, strict wallpaper/backstop/ghost-window filtering, 64×36 `VisualDiffGrid` auto-change watch, per-sentence frame binding & lightbox preview, offline Apple Vision OCR, and `pobsense_visual_frames` MCP tool with Free-tier 3-day history gating
+- **Product-Grade Speaker Diarization Upgrade**:
+  - Added bounded-inertia EMA prototype merging (`MAX_PROTOTYPE_EMA_WEIGHT = 32`) so high-sample-count voiceprints adapt smoothly across mic/room switches
+  - Added `AudioTrack::Mic`-only owner clear-lead matching with nearby-colleague veto (`>= 0.56`) and Day-1 zero-colleague runner floor (strictly isolated from `system` track)
+- **Speakers & Meeting Minutes UX Overhaul**:
+  - Count-sorted Speakers directory (descending by active-scope dots) with inline `Assign` / `Rename` row actions
+  - Bidirectional speaker selection synced to the right transcript feed while suppressing the global `Latest` indicator
+  - 4-layer 192-d CAM++ acoustic recommendation chips in the Assign modal with real similarity scores and double-click confirm
+  - Offline `<1ms` pinyin/homophone/fuzzy-syllable live search (`POST /api/pinyin`) across all confirmed speakers & meeting minutes participants
+- **Region Screenshot Red-Rectangle Annotation**:
+  - Added **Box (`R`)** and **Undo (`⌘Z` / `Delete`)** controls to the `Right ⌥` screenshot bar for multi-box `#EB2929` annotations composited at full native Retina resolution
+- **macOS System-Language Auto-Sync**:
+  - Opening Timeline now automatically follows the resolved macOS system language (or Menu Bar `Interface Language` setting) on both cold and warm launches
+
+## v0.1.11 (2026-12-24)
+
+- **All-in-One Offline Edition (`239 MB`)**: Bundled SenseVoice ASR, Silero VAD, and CAM++ speaker voiceprint models directly inside `PobSense.app` for zero-download first run
+- **Audio & Voiceprint Hardening**: Adaptive noise floor and soft normalization for low-gain headsets (e.g. EarPods), automatic owner voiceprint seeding from Right-⌘ dictation, multi-monitor screenshot overlay, Dock Quit fix, transient mechanical noise filtering, and top-level Menu Bar onboarding & diagnostics
+
 ## v0.1.3 (2026-12-23)
 
 - **Apple Developer ID Signed & Notarized DMG**: `3.76 MB` (`SHA-256: 69ee74606e4447a1793e937ecc6c3801f1b53381d7597248037c97a98cc287e8`, Notary ID `58a8dc9b-4433-4f19-8ce6-15f60438059e`)
