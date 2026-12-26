@@ -4,7 +4,7 @@
 
 **All-in-one local eyes & ears for any AI on Mac — built-in offline models, compact caret-follow dictation, Retina red-box screenshots, zoomable 24h timeline + OCR, Safari-Paper MCP minutes & 2D Voiceprint Space**
 
-[English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download macOS DMG](https://pobbot.com/dl/pobsense) · [Free Android APK](https://github.com/jqlong17/pobsense/releases/tag/android-v0.1.0)
+[English](./README.en.md) · [简体中文](./README.md) · [Website & Video Demo](https://pobbot.com/sense/) · [Download macOS DMG](https://pobbot.com/dl/pobsense) · [Free Android APK](https://github.com/jqlong17/pobsense/releases/tag/android-v0.2.0)
 
 <br />
 
@@ -65,11 +65,11 @@ Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto you
 - **Direct Notarized DMG (`v0.1.13` · `239 MB`, offline models built in)**: https://pobbot.com/dl/pobsense (also available under [GitHub Releases](https://github.com/jqlong17/pobsense/releases/latest) as `PobSense-0.1.13-arm64.dmg`)
 - **SHA-256**: `772621f556bf8ad5e5a6545fa6f2db4c4e752dff97fd9bb067377412d6a9431d`
 
-### Android Free Offline Companion (`android-v0.1.0` · 100% Free)
-- **Capabilities**: 100% offline 5-language live transcription (SenseVoiceSmall int8 + Silero VAD), 192-D CAM++ speaker diarization & interactive **2D Voiceprint Space**, full speaker management (create / rename / merge with backfill / mute / delete), experimental on-device `MNN-Pocket-0.3B` meeting summaries, and 5-minute idle model auto-unload — zero cloud uploads, works in Airplane Mode.
+### Android Free Offline Companion (`android-v0.2.0` · 100% Free)
+- **Capabilities**: **All offline models pre-bundled for zero manual download**; 100% offline 5-language live transcription & **free external audio import** (`.m4a / .mp3 / .wav` & direct Share/Open from WeChat or Files), speaker diarization & interactive **2D Voiceprint Space**, full speaker management (create / rename / merge with backfill / mute / delete), one-tap meeting rename anywhere, instant 5-language UI switching & multilingual offline meeting summaries, and 5-minute idle model auto-unload — zero cloud uploads, works in Airplane Mode.
 - **Requirements**: Android 7.0+ (API 24+) · `arm64-v8a` 64-bit devices (`>= 4 GB` RAM recommended)
-- **Signed Release APK (`17.3 MB`, R8-optimized; models download on demand in Settings)**: [PobSense-Android-v0.1.0-arm64.apk](https://github.com/jqlong17/pobsense/releases/download/android-v0.1.0/PobSense-Android-v0.1.0-arm64.apk) ([Release Notes](https://github.com/jqlong17/pobsense/releases/tag/android-v0.1.0))
-- **SHA-256**: `6d6430c6cd4c39b60b53525a9efc81e54918f03dc5a2caf4e0305980fb313e0f`
+- **Signed Release APK (`454.4 MB`, all offline models pre-bundled — install and use immediately)**: [PobSense-Android-v0.2.0-arm64.apk](https://github.com/jqlong17/pobsense/releases/download/android-v0.2.0/PobSense-Android-v0.2.0-arm64.apk) ([Release Notes](https://github.com/jqlong17/pobsense/releases/tag/android-v0.2.0))
+- **SHA-256**: `cd6e296164935e469f474d4a0ca3fbef574a4f09f43e6d88d18e0c94a73e1647`
 
 ### Windows Edition (Coming Soon)
 - Windows desktop edition is in the works — Star / Watch this repository to get notified on launch.

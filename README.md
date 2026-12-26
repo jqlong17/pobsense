@@ -4,7 +4,7 @@
 
 **给任何 AI 装上的 Mac 本地感官外设：全内置离线模型 · 离线听写与红框截屏 · 24h 时间轴与画面 OCR · Safari 纸面会议纪要 MCP 回写 · 2D 声纹空间**
 
-[简体中文](./README.md) · [English](./README.en.md) · [官网与视频演示](https://pobbot.com/sense/?lang=zh-Hans) · [下载 macOS 公证版 DMG](https://pobbot.com/dl/pobsense) · [免费下载 Android APK](https://github.com/jqlong17/pobsense/releases/tag/android-v0.1.0)
+[简体中文](./README.md) · [English](./README.en.md) · [官网与视频演示](https://pobbot.com/sense/?lang=zh-Hans) · [下载 macOS 公证版 DMG](https://pobbot.com/dl/pobsense) · [免费下载 Android APK](https://github.com/jqlong17/pobsense/releases/tag/android-v0.2.0)
 
 <br />
 
@@ -65,11 +65,11 @@
 - **公证版 DMG 直链（`v0.1.13` · `239 MB` 全内置离线模型）**：https://pobbot.com/dl/pobsense （亦可从 [GitHub Releases](https://github.com/jqlong17/pobsense/releases/latest) 下载 `PobSense-0.1.13-arm64.dmg`）
 - **SHA-256**：`772621f556bf8ad5e5a6545fa6f2db4c4e752dff97fd9bb067377412d6a9431d`
 
-### Android 免费离线伴侣版（`android-v0.1.0` · 100% 免费）
-- **定位与能力**：纯离线 5 语种实时转写（SenseVoiceSmall int8 + Silero VAD）、192 维 CAM++ 说话人分离与 **2D 声纹相似度星图**、完整说话人管理（增/删/改/合并回填/静音）、实验性 `MNN-Pocket-0.3B` 离线会议总结、5 分钟空闲自动卸载，飞行模式可用、0 字节上传云端。
+### Android 免费离线伴侣版（`android-v0.2.0` · 100% 免费）
+- **定位与能力**：**全离线模型随包内置，安装即用免手动下载**；支持 5 语种实时转写与**外部音频文件离线导入转写**（`.m4a / .mp3 / .wav` 及微信/文件分享打开）、说话人分离与 **2D 声纹相似度星图**、完整说话人管理（增/删/改/合并回填/静音）、会议标题随处一键重命名、5 语言界面即时切换与 5 语离线会议总结、5 分钟空闲自动卸载，飞行模式可用、0 字节上传云端。
 - **系统要求**：Android 7.0+（API 24+）· `arm64-v8a` 64 位机型（建议 `>= 4 GB` 内存）
-- **官方签名 APK 下载（`17.3 MB`，R8 优化，模型首次在「设置」页按需离线拉取）**：[PobSense-Android-v0.1.0-arm64.apk](https://github.com/jqlong17/pobsense/releases/download/android-v0.1.0/PobSense-Android-v0.1.0-arm64.apk)（[查看发布说明](https://github.com/jqlong17/pobsense/releases/tag/android-v0.1.0)）
-- **SHA-256**：`6d6430c6cd4c39b60b53525a9efc81e54918f03dc5a2caf4e0305980fb313e0f`
+- **官方签名 APK 下载（`454.4 MB`，全离线模型随包内置，安装即用免手动下载）**：[PobSense-Android-v0.2.0-arm64.apk](https://github.com/jqlong17/pobsense/releases/download/android-v0.2.0/PobSense-Android-v0.2.0-arm64.apk)（[查看发布说明](https://github.com/jqlong17/pobsense/releases/tag/android-v0.2.0)）
+- **SHA-256**：`cd6e296164935e469f474d4a0ca3fbef574a4f09f43e6d88d18e0c94a73e1647`
 
 ### Windows 版（即将推出）
 - Windows 桌面端正在筹备中，欢迎 Star / Watch 本仓库第一时间获取发布通知。
