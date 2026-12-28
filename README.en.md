@@ -27,7 +27,7 @@
 - **All-in-One Built-In Offline Models (`239 MB`)**: The Apple Developer ID signed & notarized DMG bundles SenseVoice ASR, Silero VAD, and CAM++ voiceprint models right inside `PobSense.app` for zero post-install downloads. Pure native footprint (zero Electron) with **~60 MB** idle RAM; the CoreML inference worker auto-unloads after 60s of inactivity.
 - **No Subscription Lock-in, Full Local MCP Loop**: Never lose AI meeting summaries inside chat windows — Claude, Cursor, or any local agent writes structured, illustrated minutes directly back into PobSense's local Safari-Paper desk via MCP.
 
-## Key Capabilities (`v0.1.14`)
+## Key Capabilities (`v0.1.15`)
 
 ### Live Meeting Copilot & Illustrated Paper Minutes
 
@@ -47,8 +47,9 @@ Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto you
 3. **Zoomable 24-Hour Timeline + Visual Capture & Offline Apple Vision OCR (Beta)**
    - Cursor-centered mousewheel zoom down to 20-minute views (1-minute bars), Select/Pan tools, bidirectional timeline ↔ transcript sync, and 1-click Meeting Start / End / Range tagging persisted to SQLite, MCP, and Copy for AI;
    - **Visual Capture & Offline Apple Vision OCR (Beta)**: ScreenCaptureKit meeting-window capture renders `72×44px` rounded inline thumbnails with `360px` hover previews; offline Apple Vision OCR skips macOS window-chrome/traffic-light bars and filters icon noise; includes a **`Has Frames (N)`** filter pill, OCR full-text search, a `6.5%` diff threshold + `12s` auto-capture cooldown, and the zero-vision-token `pobsense_visual_frames` MCP tool;
-   - **New in `v0.1.14` — Real-Time Battery ASR & Wideband Archive**: Real-time transcription on MacBook battery is now enabled by default with unlimited multi-batch auto-drain and 1-click **Flush** in the Web Console; audio archive upgraded to `16 kHz / 32 kbps` wideband AAC (still within the existing `400 MiB` 7-day rolling disk quota).
-4. **Upgraded 2D Voiceprint Space & Speaker Diarization (`v0.1.14`: Free Tier Includes Up to 5 Speakers)**
+   - **New in `v0.1.15` — 15s Single-Pass Dictation & Acoustic Silence Gate**: Raised `Right ⌘` live dictation single-pass decode and incremental checkpoint threshold to `15s` (eliminating mid-sentence cuts and stray periods between `6.5–12s`); added a pre-ASR acoustic silence gate (peak, RMS, and 20ms active-frame ratio) to block silent/fan-hiss hallucinations; upgraded overlap stitching with 1-char CJK cross-punctuation dedup and stray punctuation trimming; switched lexicon matching to longest-first order so shorter rules no longer truncate longer phrases.
+   - **Real-Time Battery ASR & Wideband Archive**: Real-time transcription on MacBook battery is enabled by default with unlimited multi-batch auto-drain and 1-click **Flush** in the Web Console; audio archive upgraded to `16 kHz / 32 kbps` wideband AAC (still within the existing `400 MiB` 7-day rolling disk quota).
+4. **Upgraded 2D Voiceprint Space & Speaker Diarization (Free Tier Includes Up to 5 Speakers)**
    - On-device 192-D CAM++ speaker matching plotted as "1 person = 1 star" in 2D space, featuring bounded-inertia EMA prototype adaptation, local-dip multi-speaker splitting (with laughter/burst veto), a `5s` context smoothing cap, and **relevant-only speaker filtering** with isotropic auto-fit zoom;
    - Count-sorted Speakers directory with inline `Assign` / `Rename`, bidirectional speaker ↔ transcript feed sync, 4-layer CAM++ Top-3 acoustic recommendation chips (with real similarity scores & double-click confirm), and 1-click anonymous bystander mute for open offices.
 5. **Upgraded On-Device ASR · 65 Built-In Lexicon Rules & AI Voice Calibration · Offline Pinyin Search · System-Language Sync**
@@ -60,11 +61,11 @@ Need a real-time AI copilot mid-meeting? PobSense automatically anchors onto you
 
 ## Download & Requirements
 
-### macOS Edition (`v0.1.14`)
+### macOS Edition (`v0.1.15`)
 - **Requirements**: macOS 15.0+ · Apple Silicon (M1 / M2 / M3 / M4)
 - **Website & Feature Video Demos**: https://pobbot.com/sense/
-- **Direct Notarized DMG (`v0.1.14` · `239 MB`, offline models built in)**: https://pobbot.com/dl/pobsense (also available under [GitHub Releases](https://github.com/jqlong17/pobsense/releases/latest) as `PobSense-0.1.14-arm64.dmg`)
-- **SHA-256**: `6ee18bbced7a2d721c720988390a4f8088cd9eb8e5052733062f8462ecff1c3e`
+- **Direct Notarized DMG (`v0.1.15` · `239 MB`, offline models built in)**: https://pobbot.com/dl/pobsense (also available under [GitHub Releases](https://github.com/jqlong17/pobsense/releases/latest) as `PobSense-0.1.15-arm64.dmg`)
+- **SHA-256**: `a1e4158d3ba2aa12346dcc4959ba9dc9c18e025c5ffb465f0fc1b3461bff32e4`
 
 ### Android Free Offline Companion (`android-v0.2.0` · 100% Free)
 - **Capabilities**: **All offline models pre-bundled for zero manual download**; 100% offline 5-language live transcription & **free external audio import** (`.m4a / .mp3 / .wav` & direct Share/Open from WeChat or Files), speaker diarization & interactive **2D Voiceprint Space**, full speaker management (create / rename / merge with backfill / mute / delete), one-tap meeting rename anywhere, instant 5-language UI switching & multilingual offline meeting summaries, and 5-minute idle model auto-unload — zero cloud uploads, works in Airplane Mode.

@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.15] - 2026-12-28
+
+### Fixed & Improved
+- **15s Single-Pass Live Dictation**: Raised `skip_vad` live dictation single-pass decode cap and incremental checkpoint threshold from `7.0s` / `11.5s` to `15.0s` (`240,000` samples, strictly within CoreML bucket 256), shifting the valley-cut search window to `[12.0s, 15.0s]` to eliminate mid-sentence splits and stray periods between `6.5–12.0s`.
+- **Pre-ASR Acoustic Silence Gate**: Added `is_dictation_near_silence_pcm16_16k_wav` (checking peak, full-segment RMS, max 20ms-frame RMS, and active-frame ratio) to block pure silence, trailing silence, and fan-hiss hallucinations before invoking CoreML SenseVoice (fail-open on non-PCM/abnormal inputs to avoid dropping speech).
+- **Dictation Overlap Stitching & 1-Char CJK Dedup**: Added `stitch_dictation_overlap_text` and mirrored improvements in Swift `stitchOverlapText`, adding 1-char CJK cross-punctuation overlap deduplication and stray leading/trailing punctuation cleanup while keeping meeting-minutes stitching semantics intact.
+- **Longest-First Lexicon Matching**: Updated `apply_lexicon_corrections` to match error terms sorted by descending character length (preserving original order for ties) so shorter rules no longer truncate longer phrases.
+- **Foundation from `v0.1.14`**: Retains the `16 kHz / 32 kbps` wideband audio archive, local-dip multi-speaker splitter (with zero/`NaN` embedding and inverted-bound guards), and `5s` context smoothing cap.
+
+### Artifacts
+- `PobSense-0.1.15-arm64.dmg` (`249,780,896` bytes / `239 MB`, offline models built in, Apple Developer ID notarized & stapled, Notary ID `8327ac38-5a2b-4c92-9847-c2f82c1bf187`)
+- SHA-256: `a1e4158d3ba2aa12346dcc4959ba9dc9c18e025c5ffb465f0fc1b3461bff32e4`
+
 ## [0.1.14] - 2026-12-28
 
 ### Added & Improved
