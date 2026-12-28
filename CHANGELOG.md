@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.14] - 2026-12-28
+
+### Added & Improved
+- **Real-Time Battery Transcription & One-Click Flush**: Enabled real-time on-device ASR on MacBook battery by default (`battery_deferred_capture = false`), removed the 200-segment batch cap for continuous multi-batch auto-drain, fixed the `max_segment_rowid()` done-cursor for live timeline updates, and added an accurate battery-deferred banner with one-click **Flush** (`POST /api/flush`) in the Web Console.
+- **Native macOS `⌘V` Edit Menu & Paste Button in License Window**: Installed standard `NSApp.mainMenu` (`⌘V`/`⌘C`/`⌘X`/`⌘A`) across all 5 locales plus an explicit **Paste** button, automatic input focus, and whitespace/newline normalization in the Pro License window.
+- **2D Voiceprint Space Filter & Free 5-Speaker Soft Cap**: Opened Speaker Diarization & 2D Voiceprint Space to Free Forever users (up to 5 confirmed speakers, preserving existing speakers after trial expiry), and added relevant-only speaker filtering (`All Prototypes ↔ Relevant Only`), isotropic auto-fit zoom, and a responsive `.vp-toolbar` across all 5 locales.
+- **65 Built-In Lexicon Rules & AI Voice Lexicon Calibration**: Bundled `pobsense_core` (22 rules) and `ai_dev_common` (43 rules) with pack/rule toggles that never count against custom lexicon quotas, paired with single-input AI Voice Calibration in the Web Console and `pobsense lexicon {prompt,list,upsert,delete,calibrate,samples}` CLI.
+- **Wideband `16 kHz / 32 kbps` Audio Archive & Speaker Splitting Upgrade**: Fixed CoreAudio silent `12 kHz` downsampling by upgrading `.m4a` archiving to `aac@16000 -b 32000 -c 1` (within the existing `400 MiB` 7-day rolling quota), upgraded the local-dip multi-speaker splitter (`1.5s` window / `0.5s` step, laughter/burst veto, `MAX_SPLIT_PARTS = 3` for `>= 10s` segments, zero/NaN embedding guard), and unified `MAX_CONTEXT_SMOOTH_MS = 5_000` to prevent long segments from being overwritten by adjacent speakers.
+- **Lower-Latency Dictation & Capture Polish**: Added incremental prefix commit for Right-`⌘` dictation, second-tap Right-`⌥` cancel for screenshot overlay, per-request CoreML `autoreleasepool` drain, and Web Console viewport/optical-spacing fixes.
+
+### Artifacts
+- `PobSense-0.1.14-arm64.dmg` (`249,859,662` bytes / `239 MB`, offline models built in, Apple Developer ID notarized & stapled, Notary ID `814abde2-4c2d-419d-88f0-8b969ca3adc6`)
+- SHA-256: `6ee18bbced7a2d721c720988390a4f8088cd9eb8e5052733062f8462ecff1c3e`
+
 ## [0.1.13] - 2026-12-25
 
 ### Changed
