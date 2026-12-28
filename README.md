@@ -1,3 +1,5 @@
+> **仓库已迁移**：后续 PobSense 新版本与文档统一发布在 [ruskalong/pobsense](https://github.com/ruskalong/pobsense)（本仓库仅保留历史版本，不再更新）。
+
 <div align="center">
 
 # PobSense

@@ -1,3 +1,5 @@
+> **Moved**: Future PobSense releases and docs are now maintained at [ruskalong/pobsense](https://github.com/ruskalong/pobsense). This repository is kept for legacy links only and will no longer receive updates.
+
 <div align="center">
 
 # PobSense
